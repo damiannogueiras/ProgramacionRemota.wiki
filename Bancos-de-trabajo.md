@@ -4,7 +4,9 @@ Los bancos de trabajo son maquetas con diferentes sistemas.
 
 Estos sistemas son los que serán programados desde las diferentes instancias de Node-RED.
 
-Cada banco de trabajo tiene asociado un Node-RED (puede tener varios 'flows'), se lanza cada uno en un puerto diferente.
+Cada banco de trabajo tiene asociado una instancia de Node-RED (que a su vez puede tener varios 'flows').
+
+Cada instancia se lanza en un puerto diferente.
 
 El componente principal del banco de trabajo es un microcontrolador conectado por USB al Servidor.
 
@@ -14,7 +16,7 @@ Se puede usar los nodos:
 * Arduino `node-red-node-arduino`
 * Johnny Five `node-red-contrib-johnny5`
 
-
+El 'flow' inicial tiene los componentes básico de acceso a los dispositivos, con la configuración del puerto serie utilizado (por ejemplo `/dev/ttyUSB0`, `/dev/ttyACM1`, etc.).
 Una vez programado el 'flow', con 'Deploy' podemos empezar a interactuar con lo programado.
   
 ## Documentación
