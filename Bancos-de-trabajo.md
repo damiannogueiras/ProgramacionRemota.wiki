@@ -14,7 +14,11 @@ Se puede usar los nodos:
 * Arduino `node-red-node-arduino`
 * Johnny Five `node-red-contrib-johnny5`
 
+
+Una vez programado el 'flow', con 'Deploy' podemos empezar a interactuar con lo programado.
+  
 ## Documentación
+
 * [Configuración de Node-RED](https://nodered.org/docs/user-guide/runtime/configuration)
 
 * [Varias instancias de Node-RED](https://discourse.nodered.org/t/multiple-nodered-instances-on-different-ports-linux-systemd/9555)
