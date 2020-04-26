@@ -1,0 +1,22 @@
+# Acceso web
+
+Para poder elegir en que banco de trabajo queremos trabajar/programar accederemos a la página web:
+
+http://URL_del_proyecto
+
+Desde esta web (realizada en Angular) podremos ver:
+
+* Los bancos de trabajo disponibles
+* En que estado están (Libre, Ocupado, Cargando, Error)
+* Breve descripción de cada banco
+* Unidad didáctica de cada banco
+* Solicitar el uso de un banco de trabajo libre
+* Tiempo de espera, si el banco está ocupado
+
+Para solicitar el uso de un banco de trabajo, tendremos que loguearnos.
+
+Si el banco está libre, y el logueo tuvo éxito. Se nos enviará a nuestro correo electrónico:
+
+* el usuario y la contraseña para acceder al editor de Node-RED
+* enlace del editor de Node-RED
+* Tiempo de uso del banco
