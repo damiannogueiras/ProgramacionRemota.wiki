@@ -17,6 +17,7 @@ Se puede usar los nodos:
 * Johnny Five `node-red-contrib-johnny5`
 
 El 'flow' inicial tiene los componentes básico de acceso a los dispositivos, con la configuración del puerto serie utilizado (por ejemplo `/dev/ttyUSB0`, `/dev/ttyACM1`, etc.).
+
 Una vez programado el 'flow', con 'Deploy' podemos empezar a interactuar con lo programado.
   
 ## Documentación
