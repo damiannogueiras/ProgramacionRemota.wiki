@@ -4,7 +4,7 @@ Los bancos de trabajo son maquetas con diferentes sistemas.
 
 Estos sistemas son los que serán programados desde las diferentes instancias de Node-RED.
 
-Cada banco de trabajo tiene asociado un Node-RED (puede tener varios 'flows').
+Cada banco de trabajo tiene asociado un Node-RED (puede tener varios 'flows'), se lanza cada uno en un puerto diferente.
 
 El componente principal del banco de trabajo es un microcontrolador conectado por USB al Servidor.
 
