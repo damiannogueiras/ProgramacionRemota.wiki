@@ -2,6 +2,10 @@
 
 Los datos de los bancos y de los usuarios logueados se guardaran en Firebase.
 
+Nombre del proyecto: "ProgramacionRemota"
+
+Habilitada la autenticación por Google.
+
 ## Datos guardados
 
 Esquema de los bancos
