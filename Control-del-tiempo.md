@@ -2,8 +2,9 @@
 
 El Servidor correrá por medio de `cron` un script en Python cada minuto.
 
-Gestionará el tiempo que queda para finalizar la sesión de la base de datos.
+Gestionará el tiempo que queda para finalizar la sesión (almacenado en la base de datos).
 
+Ciclo del script:
 * Recorrerá todos los bancos de trabajo
 * Entre los que están ocupados (`state == 'busy'`)
   - Descontará 1min. al `t_remaining`
@@ -12,4 +13,4 @@ Gestionará el tiempo que queda para finalizar la sesión de la base de datos.
     - Cierra la instancia de Node-RED
     - Genera una nueva contraseña para el banco, la guarda en la base de datos
     - Cambia el estado a libre (`status ='free'`)
-    - resetea el tiempo (`t_remaining = 0`)
+    - resetea el tiempo (`t_remaining = t_total`)
