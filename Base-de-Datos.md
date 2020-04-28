@@ -14,6 +14,7 @@ Por cada banco/`workbenchs` que tiene su `id`:
 
 * `userNodeRED` (usario único del banco, podría ser siempre el mismo, este podría ser el `id`)
 * `pass` (contraseña, generada aleatoriamente cada vez que se cierra una sesión)
+* `t_total` (tiempo total de uso del banco, depende de la Unidad Didáctica del banco)
 * `t_remaining` (tiempo que falta para caducar la sesion)
 * `status` (libre,ocupado,cargando,error)
 * `userLogueado` (email del user logueado)
