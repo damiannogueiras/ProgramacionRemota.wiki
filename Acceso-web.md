@@ -26,3 +26,8 @@ Si el banco está libre, y el logueo tuvo éxito. Se nos enviará a nuestro corr
 La página es un proyecto de Angular.
 
 Utiliza Angular Material
+
+***
+## Documentación
+
+[Consulta datos firebase](https://blog.nubecolectiva.com/como-integrar-firebase-y-angular-7-listado-de-datos-desde-firebase-parte-2/)
