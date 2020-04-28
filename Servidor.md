@@ -4,8 +4,8 @@ El servidor puede ser una raspberry o similar.
 
 Tiene instalado:
 
-* Servidor node.js
-* Node-Red (una instancia para cada banco de trabajo)
+* Servidor [node.js](https://nodered.org/)
+* [Node-Red](https://nodered.org/) (una instancia para cada banco de trabajo)
 * [Aplicación web](https://github.com/damiancastelao/ProgramacionRemota/wiki/Acceso-web) (en Angular) para entrar en los bancos de trabajo.
 * Punto de acceso para que los esp8266 con [cámara](https://github.com/damiancastelao/ProgramacionRemota/wiki/Visualizaci%C3%B3n-del-banco), manden imágenes al vivo del banco correpondiente. 
 * Scripts en Python para:
