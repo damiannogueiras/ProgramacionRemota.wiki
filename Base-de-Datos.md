@@ -38,12 +38,10 @@ Por cada servidor/`server` que tiene su `id`:
 * descr: datos del servidor, como a quien pertenece, donde está, etc, todo en el mismo valor
 * URL: dirección para acceder al servidor
 
+***
 
 ## Documentación
 
 [Nodo de firebase](https://flows.nodered.org/node/node-red-contrib-firebase)
+
 [Acceder a datos desde Angular](https://blog.nubecolectiva.com/como-integrar-firebase-y-angular-7-listado-de-datos-desde-firebase-parte-2/)
-
-
-
-
