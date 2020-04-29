@@ -1,17 +1,17 @@
-# Acceso web
+# Aplicación web
 
 Para poder elegir en que banco de trabajo queremos trabajar/programar accederemos a la página web:
 
 http://URL_del_proyecto
 
-Desde esta web podremos ver:
+Desde esta web podremos:
 
-* Los bancos de trabajo disponibles
-* En que estado están (Libre, Ocupado, Cargando, Error)
-* Breve descripción de cada banco
-* Unidad didáctica de cada banco
+* Listar los bancos de trabajo y ver
+  - Estado (Libre, Ocupado, Cargando, Error)
+  - Breve descripción de cada banco
+  - Unidad didáctica de cada banco
+  - Tiempo de espera, si el banco está ocupado
 * Solicitar el uso de un banco de trabajo libre
-* Tiempo de espera, si el banco está ocupado
 
 Para solicitar el uso de un banco de trabajo, tendremos que loguearnos.
 
@@ -23,9 +23,7 @@ Si el banco está libre, y el logueo tuvo éxito. Se nos enviará a nuestro corr
 
 ## Código
 
-La página es un proyecto de Angular.
-
-Utiliza Angular Material
+Utilizamos Angular (client side) + Express (server side).
 
 ***
 ## Documentación
