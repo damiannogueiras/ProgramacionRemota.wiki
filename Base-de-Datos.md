@@ -43,5 +43,3 @@ Por cada servidor/`server` que tiene su `id`:
 ## Documentación
 
 [Nodo de firebase](https://flows.nodered.org/node/node-red-contrib-firebase)
-
-[Acceder a datos desde Angular](https://blog.nubecolectiva.com/como-integrar-firebase-y-angular-7-listado-de-datos-desde-firebase-parte-2/)
