@@ -1,10 +1,10 @@
 # Lanzador de cada Node-RED
 
-Cuando el usuario se loguea con éxito y selecciona un banco de trabajo libre, se lanza el Node-RED correspondiente mediante un script en Python.
+Cuando el usuario se loguea con éxito y selecciona un banco de trabajo libre, se lanza el Node-RED correspondiente.
 
 * Cambia el estado a 'cargando' (`state = 'load`)
-* Lanza con los scripts de arranque el Node-RED correspondiente
-* Envia un email con:
+* Lanza el Node-RED correspondiente
+* Avisa al frontend:
   - Usuario y contraseña para entrar en el Editor
   - Enlaces al editor y al 'dashboard'
   - Tiempo de sesión
@@ -16,4 +16,4 @@ Cuando el usuario se loguea con éxito y selecciona un banco de trabajo libre, s
 
 [Lanzar Node](https://nodered.org/docs/getting-started/raspberrypi)
 
-[Firebase en raspberry](https://github.com/thisbejim/Pyrebase#database)
+[]()
