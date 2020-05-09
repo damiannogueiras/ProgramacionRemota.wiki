@@ -2,6 +2,8 @@
 
 El lado del cliente está desarrollado en Angular CLI.
 
+lanzamos la aplicación en el puerto 4200.
+
 El aspecto está configurado con angular material
 
 ##  Documentación
