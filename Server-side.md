@@ -2,12 +2,18 @@
 
 Lado servidor desarrollado en [Express](https://expressjs.com/es/)
 
-Embebemos nodo-RED
+Lanzamos el servidor en el puerto 4100.
+
+Debidos a los problemas de los sockets, no embebemos el Node-RED en el servidor.
+
+Cada instancia la 'levantaremos' con comandos desde el express usando el módulo _child_process_.
 
 Tareas realizadas:
 
 * Lanzar instancia de node-RED
 
 ## Documentación
+
+[Ejecutar comando desde nodejs](https://nodejs.org/api/child_process.html#child_process_child_process_exec_command_options_callback)
 
 [Embeber node-RED](https://nodered.org/docs/user-guide/runtime/embedding)
