@@ -2,6 +2,8 @@
 
 Cuando el usuario se loguea con éxito y selecciona un banco de trabajo libre, se lanza el Node-RED correspondiente.
 
+Utilizaremos la herramienta pm2
+
 * Cambia el estado a 'cargando' (`state = 'load`)
 * Lanza el Node-RED correspondiente
 * Avisa al frontend:
@@ -16,4 +18,4 @@ Cuando el usuario se loguea con éxito y selecciona un banco de trabajo libre, s
 
 [Lanzar Node](https://nodered.org/docs/getting-started/raspberrypi)
 
-[]()
+[PM2](https://github.com/Unitech/pm2)
