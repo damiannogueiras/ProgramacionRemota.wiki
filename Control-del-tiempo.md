@@ -1,8 +1,13 @@
 # Control del tiempo de la sesión
 
-El Servidor correrá por medio de `cron` un script en Python cada minuto.
-
 Gestionará el tiempo que queda para finalizar la sesión (almacenado en la base de datos).
+
+El Servidor correrá por medio de `cron` un script en Python cada minuto:
+
+`# descontamos un minuto cada minuto de los bancos ocupados`
+
+`*/1 * * * * python /home/pi/ProgramacionRemota/python/cronometro.py`
+
 
 Ciclo del script:
 * Recorrerá todos los bancos de trabajo
@@ -14,3 +19,4 @@ Ciclo del script:
     - Genera una nueva contraseña para el banco, la guarda en la base de datos
     - Cambia el estado a libre (`status ='free'`)
     - resetea el tiempo (`t_remaining = t_total`)
+    - pone un avatar aleatorio
