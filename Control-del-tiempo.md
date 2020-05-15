@@ -16,7 +16,6 @@ Ciclo del script:
   - Comprobar si es menor que 10 minutos, enviar un recordatorio al usuario (esto se podría hacer desde el propio 'flow')
   - Si es menor que cero, es que acabó
     - Cierra la instancia de Node-RED
-    - Genera una nueva contraseña para el banco, la guarda en la base de datos
     - Cambia el estado a libre (`status ='free'`)
     - resetea el tiempo (`t_remaining = t_total`)
     - pone un avatar aleatorio
