@@ -19,6 +19,13 @@ Se puede usar los nodos:
 El 'flow' inicial tiene los componentes básico de acceso a los dispositivos, con la configuración del puerto serie utilizado (por ejemplo `/dev/ttyUSB0`, `/dev/ttyACM1`, etc.).
 
 Una vez programado el 'flow', con 'Deploy' podemos empezar a interactuar con lo programado.
+
+## Añadir un banco de trabajo
+
+* Añadir entrada en firebase, `/workbenchs`
+* Añadir entrada en el ecosistema pm2, `ecosystem.config.js`
+* Crear directorio `/home/pi/ProgramacionRemota/node-red/AAXX`
+* Crear fichero de configuración del nodo `settings.js`
   
 ## Documentación
 
