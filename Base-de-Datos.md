@@ -10,17 +10,23 @@ Habilitada la autenticación por Google.
 
 Esquema de los bancos
 
-Por cada banco/`workbenchs` que tiene su `id`:
+Por cada banco/`workbenchs` que tiene su `id` (AA00, AA01, etc.):
 
-* `userNodeRED` (usario único del banco, podría ser siempre el mismo, este podría ser el `id`)
-* `pass` (contraseña, generada aleatoriamente cada vez que se cierra una sesión)
-* `t_total` (tiempo total de uso del banco, depende de la Unidad Didáctica del banco)
-* `t_remaining` (tiempo que falta para caducar la sesion)
-* `status` (libre,ocupado,cargando,error)
-* `userLogueado` (email del user logueado)
-* `URL` (URL de acceso al Node-RED, incluyendo puerto)
+
 * `descr`(breve descripción, con hashtags para poder hacer filtros)
 * `UD`(URL de la Unidad Didáctica)
+* `URL` (URL de acceso al Node-RED, incluyendo puerto)
+* `avatar` (avatar random si el banco no está ocupado, si está ocupado avatar del usuario que lo ocupa)
+* `components` (componentes utilizados en el banco)
+* `descr` (descripción del banco)
+* `nombre` (nombre identificativo del banco)
+* `pass` (contraseña, generada aleatoriamente cada vez que se cierra una sesión)
+* `photo`(imagen identificativa del banco)
+* `status` (libre, ocupado, cargando, error)
+* `t_total` (tiempo total de uso del banco, depende de la Unidad Didáctica del banco)
+* `t_remaining` (tiempo que falta para caducar la sesion)
+* `userLogueado` (email del user que esta ocupando el banco)
+* `userNodeRED` (usario único del banco, siempre el mismo)
 
 Esquema de los usuarios (`users`) 
 
