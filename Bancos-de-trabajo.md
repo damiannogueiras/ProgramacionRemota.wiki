@@ -23,6 +23,11 @@ Una vez programado el 'flow', con 'Deploy' podemos empezar a interactuar con lo 
 ## Añadir un banco de trabajo
 
 * Añadir entrada en firebase, `/workbenchs`
+
+  Podemos importar un fichero json con solo los bancos bancos, seleccionando la ruta en la importación
+  
+  Ejemplo en el directorio firebase. 
+ 
 * Añadir entrada en el ecosistema pm2, `ecosystem.config.js`
 * Crear directorio `/home/pi/ProgramacionRemota/node-red/AAXX`
 * Copiar estructura del nodo AA00, reconfigurar `settings.js`

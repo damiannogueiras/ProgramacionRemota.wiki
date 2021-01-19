@@ -2,7 +2,8 @@
 
 Los datos de los bancos y de los usuarios logueados se guardaran en Firebase.
 
-Nombre del proyecto: "ProgramacionRemota"
+Nombre del proyecto: ["ProgramacionRemota"](https://console.firebase.google.com/project/programacionremota)
+
 
 Habilitada la autenticación por Google.
 

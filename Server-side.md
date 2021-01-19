@@ -2,7 +2,9 @@
 
 Lado servidor desarrollado en [Express](https://expressjs.com/es/)
 
-Lanzamos el servidor en el puerto 4100.
+Lanzamos el servidor en el puerto 4100, desde el dir de instalación.
+
+```$node ./node_modules/nodemon/bin/nodemon.js express/server.js```
 
 Debidos a los problemas de los sockets, no embebemos el Node-RED en el servidor.
 
