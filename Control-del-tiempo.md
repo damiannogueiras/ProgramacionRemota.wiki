@@ -2,6 +2,10 @@
 
 Gestionará el tiempo que queda para finalizar la sesión (almacenado en la base de datos).
 
+Lo configuramos en el usuario pi.
+
+`$ crontab -u pi -e`
+
 El Servidor correrá por medio de `cron` un script en Python cada minuto:
 
 `# descontamos un minuto cada minuto de los bancos ocupados`
