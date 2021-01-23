@@ -6,7 +6,9 @@ Estos sistemas son los que serán programados desde las diferentes instancias de
 
 Cada banco de trabajo tiene asociado una instancia de Node-RED (que a su vez puede tener varios 'flows').
 
-Cada instancia se lanza en un puerto diferente.
+Cada instancia se lanza en un puerto diferente.~
+
+Los usuarios tienen su propio directorio con los módulos que instalen y sus flows.
 
 El componente principal del banco de trabajo es un microcontrolador conectado por USB al Servidor.
 
@@ -28,9 +30,9 @@ Una vez programado el 'flow', con 'Deploy' podemos empezar a interactuar con lo 
   
   Ejemplo en el directorio firebase. 
  
-* Añadir entrada en el ecosistema pm2, `ecosystem.config.js`
-* Crear directorio `/home/pi/ProgramacionRemota/node-red/AAXX`
-* Copiar estructura del nodo AA00, reconfigurar `settings.js`
+  ~Añadir entrada en el ecosistema pm2, ecosystem.config.js~~
+* Crear directorio `/home/pi/ProgramacionRemota/node-red/AAXXX`
+* Copiar estructura del nodo AA000, reconfigurar `settings.js`
   
 ## Documentación
 

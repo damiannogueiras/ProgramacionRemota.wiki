@@ -12,7 +12,8 @@ Cada instancia la 'levantaremos' con comandos desde el express usando el módulo
 
 Tareas realizadas:
 
-* Lanzar instancia de node-RED
+* Lanzar instancia de node-RED (`pm2 start`)
+* Parar instancia (`pm2 delete`)
 
 ## Documentación
 

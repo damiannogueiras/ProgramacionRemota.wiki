@@ -1,6 +1,8 @@
 # Lanzador de cada Node-RED
 
-Cuando el usuario se loguea con éxito y selecciona un banco de trabajo libre, se lanza el Node-RED correspondiente.
+Cuando el usuario se loguea con éxito y selecciona un banco de trabajo libre, se lanza el Node-RED correspondiente desde el servidor express.
+
+Fichero involucrado: `express/server.js`
 
 * Cambia el estado a 'cargando' (`state = 'load'`)
 * Lanza el Node-RED correspondiente
@@ -11,19 +13,25 @@ Cuando el usuario se loguea con éxito y selecciona un banco de trabajo libre, s
   - En caso de error en el Node o que el banco esté ocupado lo comunica
 * Cambia el estado a 'ocupado' (`state = 'busy`)
 
-Para esto utilizaremos la herramienta pm2
+Para esto utilizaremos la herramienta pm2 ~~con ecosystem~~
 
-Configuraremos un ecosistema (fichero `ecosystem.config.js`), cada entrada se corresponde con un banco
+`$ pm2 start ~~ecosystem.config.js --only AAXX~~
+
+~~Configuraremos un ecosistema (fichero `ecosystem.config.js`), cada entrada se corresponde con un banco~~
+
+Montamos el comando en el express
 
   `script: 'node-red',`
 
-  `args: '-s /home/pi/ProgramacionRemota/node-red/AAXX/settings.js',`
+  `args: ` _ver código descripcion_
 
-  `cwd: '/home/pi/ProgramacionRemota/node-red/AAXX',`
+  `watch: 'true'`
 
-  `watch: 'false',`
-
-  `name: 'AAXX' `
+  `name: 'AAXXX'`
+  
+  Monitorizamos los procesos con:
+  
+  `$ pm2 monit`
 
 
 ## Documentación

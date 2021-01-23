@@ -7,7 +7,7 @@ Tiene instalado:
 * Servidor [node.js](https://nodered.org/)
 * [Node-Red](https://nodered.org/) (una instancia para cada banco de trabajo)
 * [Aplicación web](https://github.com/damiancastelao/ProgramacionRemota/wiki/Acceso-web) (en Angular) para entrar en los bancos de trabajo.
-* Punto de acceso para que los esp8266 con [cámara](https://github.com/damiancastelao/ProgramacionRemota/wiki/Visualizaci%C3%B3n-del-banco), manden imágenes al vivo del banco correpondiente. 
+* Punto de acceso para que los esp32 con [cámara](https://github.com/damiancastelao/ProgramacionRemota/wiki/Visualizaci%C3%B3n-del-banco), manden imágenes al vivo del banco correpondiente. 
 * Scripts en Python para:
   + [Gestión del tiempo de la sesión](https://github.com/damiancastelao/ProgramacionRemota/wiki/Control-del-tiempo)
   + [Lanzar las distintas instancias de Node-RED](https://github.com/damiancastelao/ProgramacionRemota/wiki/Lanzador-de-Node)
