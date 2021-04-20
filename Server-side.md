@@ -2,7 +2,9 @@
 
 Lado servidor desarrollado en [Express](https://expressjs.com/es/)
 
-Lanzamos el servidor en el puerto 4100, desde el dir de instalación.
+Utilizamos [pm2 para lanzarlo como daemon](https://dev.to/bogdaaamn/run-your-nodejs-application-on-a-headless-raspberry-pi-4jnn)
+
+Si lo queremos lanzar el servidor en el puerto 4100, desde la consola, en el dir de instalación:
 
 ```$node ./node_modules/nodemon/bin/nodemon.js express/server.js```
 
